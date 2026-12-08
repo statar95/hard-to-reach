@@ -4,6 +4,8 @@ Find who you know that knows them, and ask for the intro in one click.
 
 A clean, standalone copy of tooling I built for my own work, broken out so anyone can use it.
 
+![hard-to-reach in demo mode: targets, mutual connections ranked by closeness, and one-click intro asks](docs/screenshot.png)
+
 Give it the people you can't reach directly: a buyer, a hiring manager, an investor, an expert. For each one it finds your mutual connections on LinkedIn, ranks them by how well you actually know them, and drafts a short intro ask you can edit and send. Nothing is sent until you click Send.
 
 ## How it works
